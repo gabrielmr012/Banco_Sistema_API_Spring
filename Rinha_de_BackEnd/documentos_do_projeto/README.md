@@ -229,3 +229,13 @@ Para contribuir com o projeto:
 3. Faça commit das suas alterações: `git commit -m 'Implementando minha feature'`
 4. Envie para o repositório remoto: `git push origin minha-feature`
 5. Crie um Pull Request
+
+## Próximo teste
+
+1. Testar transação por Débto. - Funcionando
+
+## Pastas alteradas
+ContaController - O método de Save foi retirada a verificação de saldo inicial menor que 0, por conta da transação por Débto
+ExtratoDto
+RegrasConta
+Conta Service

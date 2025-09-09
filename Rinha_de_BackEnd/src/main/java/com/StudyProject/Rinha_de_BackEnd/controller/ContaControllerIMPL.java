@@ -77,7 +77,9 @@ public class ContaControllerIMPL implements ContaController {
         return ResponseEntity.ok().body(extratoDto);
     }
 
-    @GetMapping("/extrato_da_conta/{id_Conta}")//funcionando
+    
+
+    @GetMapping("/extrato_da_conta/{id_Conta}")//Retornando Null por conta do extratoService que busca um extrato por id da conta
     public ResponseEntity<List<ExtratoDto>> lista_Extrato_Conta(@PathVariable Integer id_Conta){
         List<ExtratoDto> extratoDto = contaService.extrato_Da_Conta(id_Conta);
         return ResponseEntity.ok().body(extratoDto);

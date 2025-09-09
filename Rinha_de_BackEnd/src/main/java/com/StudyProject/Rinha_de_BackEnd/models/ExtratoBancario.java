@@ -2,6 +2,7 @@ package com.StudyProject.Rinha_de_BackEnd.models;
 
 import java.time.LocalDateTime; // alterado de java.sql.Time para java.time.LocalDateTime
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -19,6 +20,7 @@ public class ExtratoBancario {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")//
     private Integer id;
+    @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "dd/MM/yyyy HH:mm:ss")
     @Column(name = "data_da_transacao")
     private LocalDateTime data_Da_Transacao; // alterado para LocalDateTime
     @Column(name = "valor_da_transacao", nullable = false)

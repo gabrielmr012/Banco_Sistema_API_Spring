@@ -41,10 +41,10 @@ public class ContaService {
     }
 
     public ContaBancaria save(ContaBancaria conta){
-        
-        if(conta.getSaldo_Atual() < 0 ){
-            throw new UnprocessableEntity("Saldo inicial não pode ser negativo");
-        }
+
+        //if(conta.getSaldo_Atual() < 0 ){
+            //throw new UnprocessableEntity("Saldo inicial não pode ser negativo");
+        //}
 
         if (!rConta.validar_Saldo(conta)) {
             throw new UnprocessableEntity("Saldo não pode ser menor que o limite da conta.");

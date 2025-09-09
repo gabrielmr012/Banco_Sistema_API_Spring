@@ -54,7 +54,7 @@ public class RegrasConta {
     @Transactional
     public ContaBancaria conta_Transaçao_Debito(ContaBancaria contaDestino, Integer valor, String tipo, String descricao){
             
-            if(valor == null || valor <= 0 || contaDestino.getSaldo_Atual() < valor){
+            if(valor == null || valor <= 0){
                 throw new UnprocessableEntity("Valor inválido para transação de débito!");
             }
 

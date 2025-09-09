@@ -3,10 +3,12 @@ package com.StudyProject.Rinha_de_BackEnd.dtos;
 import java.time.LocalDateTime;
 
 import com.StudyProject.Rinha_de_BackEnd.models.ExtratoBancario;
+import com.fasterxml.jackson.annotation.JsonFormat;
 
 
 public class ExtratoDto {
 
+    @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "dd/MM/yyyy HH:mm:ss")
     private LocalDateTime data_Da_Transacao;
     private Integer valor_Da_Transacao;
     private String tipo_Da_Transacao;
